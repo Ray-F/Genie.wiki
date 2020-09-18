@@ -11,3 +11,9 @@ Navigate to directory folder in (2) and type `yarn install`, then `yarn run init
 
 ### 4) Beginning development
 To start the development environment, type `yarn run dev` in the root directory (Genie) folder.
+
+
+### 5) Check if everything is working
+Navigate to `localhost:3000` and you should be greeted by Genie Client.
+
+Navigate to `localhost:9002` and you should be greeted by Genie Express API.
